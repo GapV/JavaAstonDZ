@@ -1,5 +1,6 @@
+package MyHashMap;
+
 import java.util.Objects;
-import java.util.concurrent.CancellationException;
 
 public class Car {
 
